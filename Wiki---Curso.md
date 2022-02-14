@@ -1,0 +1,3 @@
+Welcome to the Curso wiki!
+
+Aquí va el contenido que explica a detalle... 
